@@ -64,20 +64,25 @@
 
 ## 🏆 Verified Certifications & Recognition
 
-| Credential / Achievement | Issuer & Scope | Verification |
-| :--- | :--- | :--- |
-| **Fortinet NSE 5 — FortiAnalyzer 7.6 Analyst** | Fortinet · Centralized logging, SOC reporting, threat analytics & incident correlation | [Verify on Credly](https://www.credly.com/badges/c5337819-4f82-4dc1-9326-b2976fbf1416/linked_in_profile) |
-| **Fortinet NSE 6 — FortiSIEM 7.4 Analyst** | Fortinet · SIEM event correlation, CMDB, rule engineering & SOC operations | [Verify on Credly](https://www.credly.com/badges/81cea1ad-4490-478b-94f4-cfc1f636efce/linked_in_profile) |
-| **CLLMSE** *(Certified LLM Security Engineer)* | Red Team Leaders · LLM threat modeling, adversarial prompting & AI defense | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/2c6dd97819752e8b) |
-| **CLLMSP** *(Certified LLM Security Practitioner)* | Red Team Leaders · Practical LLM vulnerability assessment & mitigation | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/e727c1bf3c11bfaf) |
-| **CCEP** *(Certified Cybersecurity Educator & Professional)* | Red Team Leaders · Core offensive & defensive cybersecurity foundations | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/f09bd481f6242af5) |
-| **CyberTalents Certification** (`00000003341`) | CyberTalents · Hands-on cybersecurity & CTF competency | [Verify Certificate](https://cybertalents.com/certifications/76fb21b3-165d-41c9-92b8-728d474a279e) |
-| **NTI × Huawei HCIA-Security V4.0** | **1st of 23** · **100% Practical Score** · Awarded Official Exam Voucher | *Verified Program Rank* |
-| **NTRA × NTI FortiOS 7.6** | **1st Place Capstone Lead** · Awarded Official Exam Voucher | *Verified Capstone Award* |
-| **Huawei Cloud HCCDA** | **Full Score** · Cloud Architecture & Security Foundations | *Verified Achievement* |
-| **CCNA 200-301 & CCNP 350-401 ENCOR** | Cisco · Enterprise Networking, Routing, Switching & Security | *Completed Tracks* |
-| **GRC Training** | Tips Hindawi · **NIST CSF 2.0** & **ISO/IEC 27001** Governance | *Completed Track* |
-| **120-Hour Cyber Camp** | Information Technology Institute (ITI) · Intensive Cybersecurity Operations | *Completed Track* |
+| # | Credential / Program | Details & Scope | Verification |
+| :-: | :--- | :--- | :--- |
+| 1 | **NTI × Huawei ICT Academy — HCIA-Security V4.0** | 80 hrs · **Ranked 1st of 23** · **100% Practical** · Awarded Official Exam Voucher | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/3025761554/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 2 | **NTRA × NTI — Fortinet FortiGate Administrator** | **FortiOS 7.6** · **1st Place Capstone Team Lead** · Awarded Official Exam Voucher | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/3025774163/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 3 | **NTI × EG-CERT — Cybersecurity Academy** | National Cybersecurity Academy Track (2025) | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/3025783243/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 4 | **NTI — Ethical Hacking Track** | Offensive Security & Penetration Testing Track (2026) | *NTI Track* |
+| 5 | **ITI — Cyber Camp** | **120-Hour Bootcamp** · Intensive Cybersecurity Operations (2026) | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/3025770584/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 6 | **ITI / Mahara-Tech — Cybersecurity for Beginners** | Core Cybersecurity & Network Defense Foundations | *ITI / Mahara-Tech* |
+| 7 | **Huawei Cloud — HCCDA Tech Essentials** | **Full Score** · Cloud Architecture & Security Fundamentals | *Full Score* |
+| 8 | **Fortinet NSE 5 — FortiAnalyzer 7.6 Analyst** | Centralized Logging, SOC Reporting, Threat Analytics & Incident Correlation | [Verify on Credly](https://www.credly.com/badges/c5337819-4f82-4dc1-9326-b2976fbf1416/linked_in_profile) |
+| 9 | **Fortinet NSE 6 — FortiSIEM 7.4 Analyst** | SIEM Event Correlation, CMDB, Rule Engineering & SOC Operations | [Verify on Credly](https://www.credly.com/badges/81cea1ad-4490-478b-94f4-cfc1f636efce/linked_in_profile) |
+| 10 | **Red Team Leaders — Certified LLM Security Expert (CLLMSE)** | LLM Threat Modeling, Adversarial Prompting & AI Defense | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/2c6dd97819752e8b) |
+| 11 | **Red Team Leaders — Certified LLM Security Professional (CLLMSP)** | Practical LLM Vulnerability Assessment & Mitigation | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/e727c1bf3c11bfaf) |
+| 12 | **Red Team Leaders — Certified Cybersecurity Educator Professional (CCEP)** | Core Offensive & Defensive Cybersecurity Foundations | [Verify Certificate](https://courses.redteamleaders.com/exam-completion/f09bd481f6242af5) |
+| 13 | **Tips Hindawi — Governance, Risk & Compliance (GRC)** | **NIST CSF 2.0** & **ISO/IEC 27001** Governance & Risk Management (2026) | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/3025785082/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 14 | **Digital Training Center — CCNA 200-301 & CCNP 350-401 ENCOR** | Enterprise Networking, Routing, Switching & Security (2025) | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/2821515585/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 15 | **Digital Training Center — Cisco Cyber Security & Soft Skills** | Cisco Cybersecurity & Professional Communication (2024) | [View Credential](https://www.linkedin.com/in/omarak1/overlay/Position/2594520220/treasury/?profileId=ACoAAFEu5gsBcYwDVIZzWEhCbxp3VQFLS9GauCE) |
+| 16 | **CyberTalents Certified** | Certificate No. `00000003341` · Hands-on Cybersecurity & CTF Competency | [Verify Certificate](https://cybertalents.com/certifications/76fb21b3-165d-41c9-92b8-728d474a279e) |
+| 17 | **Self-Study (2026) — eJPT & CompTIA Security+** | Junior Penetration Tester & Security+ Exam Preparation | *In Progress* |
 
 ---
 
