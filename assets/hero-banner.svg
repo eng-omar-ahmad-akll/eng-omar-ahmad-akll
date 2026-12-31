@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" role="img" aria-label="Omar Ahmed Akl — AI Cybersecurity Engineer &amp; SOC Analyst Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#0b1628"/>
+      <stop offset="100%" stop-color="#060e1a"/>
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="46%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="amberGlow" cx="62%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.15"/>
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e1b30" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#091322" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="highlightCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1c29"/>
+      <stop offset="100%" stop-color="#111624"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38bdf8" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9 z" fill="#38bdf8" fill-opacity="0.75"/>
+    </marker>
+
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9 z" fill="#f59e0b" fill-opacity="0.85"/>
+    </marker>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="url(#cyanGlow)"/>
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="url(#amberGlow)"/>
+  <rect x="1" y="1" width="1118" height="438" rx="17" fill="none" stroke="#1e3a5f" stroke-opacity="0.65" stroke-width="1.2"/>
+
+  <!-- Top Status Bar -->
+  <g>
+    <rect x="36" y="24" width="286" height="28" rx="14" fill="#0b1a2e" stroke="#1e3a5f" stroke-width="1"/>
+    <circle cx="53" cy="38" r="4.5" fill="#22c55e"/>
+    <circle cx="53" cy="38" r="7.5" fill="#22c55e" fill-opacity="0.22"/>
+    <text x="67" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="1.1" fill="#e2e8f0">OPEN TO AI SECURITY &amp; SOC ROLES</text>
+
+    <text x="1084" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#64748b">EGYPT  ·  GITHUB.COM/ENG-OMAR-AHMAD-AKLL</text>
+  </g>
+
+  <!-- Hero Identity (Left Column) -->
+  <g>
+    <text x="36" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" letter-spacing="1.2">
+      <tspan fill="#f8fafc">OMAR AHMED </tspan><tspan fill="#f59e0b">AKL</tspan>
+    </text>
+
+    <text x="36" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600">
+      <tspan fill="#e2e8f0">AI Cybersecurity Engineer</tspan>
+      <tspan fill="#f59e0b">  ·  </tspan>
+      <tspan fill="#94a3b8">SOC &amp; Threat Defense</tspan>
+      <tspan fill="#f59e0b">  ·  </tspan>
+      <tspan fill="#94a3b8">AppSec</tspan>
+      <tspan fill="#f59e0b">  ·  </tspan>
+      <tspan fill="#94a3b8">GRC</tspan>
+    </text>
+
+    <text x="36" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#94a3b8">
+      I don't just monitor alerts — I architect defense-in-depth AI &amp; SOC systems.
+    </text>
+
+    <!-- 3 KPI Metrics -->
+    <g>
+      <text x="36" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">1ST PLACE</text>
+      <text x="36" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" letter-spacing="0.8" fill="#64748b">NTI HCIA-SEC &amp; NTRA CAPSTONE</text>
+
+      <text x="236" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="800" fill="#f59e0b">NSE 5 &amp; 6</text>
+      <text x="236" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" letter-spacing="0.8" fill="#64748b">FORTIANALYZER &amp; FORTISIEM</text>
+
+      <text x="434" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="800" fill="#38bdf8">100%</text>
+      <text x="434" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" letter-spacing="0.8" fill="#64748b">HCIA-SEC LABS &amp; HCCDA</text>
+    </g>
+  </g>
+
+  <!-- Right Terminal Profile Card -->
+  <g>
+    <rect x="652" y="70" width="432" height="176" rx="12" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+    <!-- Window Dots -->
+    <circle cx="672" cy="87" r="4.2" fill="#ef4444"/>
+    <circle cx="686" cy="87" r="4.2" fill="#f59e0b"/>
+    <circle cx="700" cy="87" r="4.2" fill="#22c55e"/>
+    <text x="1068" y="91" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">security_profile.yaml</text>
+    <line x1="652" y1="103" x2="1084" y2="103" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- YAML Rows -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <text x="670" y="125" fill="#f59e0b">focus:</text>
+      <text x="760" y="125" fill="#e2e8f0">[ai_llm_sec, soc_t1, appsec, grc]</text>
+
+      <text x="670" y="147" fill="#f59e0b">siem_edr:</text>
+      <text x="760" y="147" fill="#e2e8f0">Wazuh · FortiAnalyzer · Sysmon</text>
+
+      <text x="670" y="169" fill="#f59e0b">backend:</text>
+      <text x="760" y="169" fill="#e2e8f0">Python · Node.js · Supabase RLS</text>
+
+      <text x="670" y="191" fill="#f59e0b">standards:</text>
+      <text x="760" y="191" fill="#e2e8f0">OWASP LLM · MITRE ATT&amp;CK · NIST 2.0</text>
+
+      <text x="670" y="213" fill="#f59e0b">rule:</text>
+      <text x="760" y="213" fill="#38bdf8">"Defense in depth, zero trust first"</text>
+
+      <text x="670" y="235" fill="#f59e0b">status:</text>
+      <text x="760" y="235" font-weight="700" fill="#22c55e">ONLINE · READY TO DEFEND</text>
+    </g>
+  </g>
+
+  <!-- Section Divider -->
+  <line x1="36" y1="264" x2="1084" y2="264" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Bottom Pipeline Section -->
+  <g>
+    <text x="36" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+      <tspan fill="#f59e0b" font-weight="700">DEFENSE ARCHITECTURE</tspan>
+      <tspan fill="#64748b">  //  END-TO-END AI &amp; SOC SECURITY PIPELINE</tspan>
+    </text>
+
+    <!-- Stage 01 -->
+    <rect x="36" y="300" width="154" height="72" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.1"/>
+    <text x="113" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">01</text>
+    <text x="113" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">INGEST</text>
+    <text x="113" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94a3b8">Sysmon &amp; NGFW logs</text>
+
+    <!-- Arrow 1->2 -->
+    <line x1="193" y1="336" x2="210" y2="336" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Stage 02 -->
+    <rect x="215" y="300" width="154" height="72" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.1"/>
+    <text x="292" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">02</text>
+    <text x="292" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">DETECT</text>
+    <text x="292" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94a3b8">Wazuh &amp; Snort rules</text>
+
+    <!-- Arrow 2->3 -->
+    <line x1="372" y1="336" x2="389" y2="336" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Stage 03 -->
+    <rect x="394" y="300" width="154" height="72" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.1"/>
+    <text x="471" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">03</text>
+    <text x="471" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">TRIAGE</text>
+    <text x="471" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94a3b8">AI alert classification</text>
+
+    <!-- Arrow 3->4 -->
+    <line x1="551" y1="336" x2="568" y2="336" stroke="#f59e0b" stroke-opacity="0.85" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrowAmber)"/>
+
+    <!-- Stage 04 (Highlighted Core) -->
+    <rect x="573" y="300" width="154" height="72" rx="10" fill="url(#highlightCard)" stroke="#f59e0b" stroke-width="1.6"/>
+    <text x="650" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#f59e0b">04</text>
+    <text x="650" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">HARDEN</text>
+    <text x="650" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#fcd34d">OWASP &amp; RLS guards</text>
+
+    <!-- Arrow 4->5 -->
+    <line x1="730" y1="336" x2="747" y2="336" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Stage 05 -->
+    <rect x="752" y="300" width="154" height="72" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.1"/>
+    <text x="829" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">05</text>
+    <text x="829" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">INVESTIGATE</text>
+    <text x="829" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94a3b8">Volatility &amp; malware</text>
+
+    <!-- Arrow 5->6 -->
+    <line x1="909" y1="336" x2="926" y2="336" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Stage 06 -->
+    <rect x="931" y="300" width="154" height="72" rx="10" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.1"/>
+    <text x="1008" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">06</text>
+    <text x="1008" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">GOVERN</text>
+    <text x="1008" y="358" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94a3b8">NIST 2.0 &amp; ISO 27001</text>
+
+    <!-- Bottom Feedback Loop -->
+    <path d="M 1008 372 L 1008 405 L 113 405 L 113 378" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#arrowAmber)"/>
+    <rect x="390" y="393" width="340" height="24" rx="12" fill="#091322" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="560" y="408.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#f59e0b">SIEM TELEMETRY &amp; MITRE ATT&amp;CK FEEDBACK LOOP</text>
+  </g>
+</svg>
