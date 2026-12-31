@@ -10,21 +10,10 @@
   <br />
 
   <p>
-    <a href="https://linkedin.com/in/omarak1" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0B1628?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=050B14" alt="LinkedIn" />
-    </a>
-    <a href="mailto:eng.omar3akll@gmail.com">
-      <img src="https://img.shields.io/badge/Email-eng.omar3akll%40gmail.com-0B1628?style=flat-square&logo=gmail&logoColor=F59E0B&labelColor=050B14" alt="Email" />
-    </a>
-    <a href="https://wa.me/201010016759" target="_blank">
-      <img src="https://img.shields.io/badge/WhatsApp-Chat-0B1628?style=flat-square&logo=whatsapp&logoColor=22C55E&labelColor=050B14" alt="WhatsApp" />
-    </a>
-    <a href="https://www.credly.com/badges/c5337819-4f82-4dc1-9326-b2976fbf1416/linked_in_profile" target="_blank">
-      <img src="https://img.shields.io/badge/Fortinet-NSE_5_%26_NSE_6-0B1628?style=flat-square&logo=fortinet&logoColor=F59E0B&labelColor=050B14" alt="Fortinet NSE 5 & 6" />
-    </a>
-  </p>
-
-  <p>
+    <a href="https://linkedin.com/in/omarak1" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-OMARAK1-F59E0B?style=for-the-badge&labelColor=050B14" alt="LinkedIn" /></a>
+    <a href="mailto:eng.omar3akll@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GMAIL-F59E0B?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=050B14" alt="Email" /></a>
+    <a href="https://wa.me/201010016759" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-CHAT-F59E0B?style=for-the-badge&logo=whatsapp&logoColor=F59E0B&labelColor=050B14" alt="WhatsApp" /></a>
+    <a href="https://www.credly.com/badges/c5337819-4f82-4dc1-9326-b2976fbf1416/linked_in_profile" target="_blank"><img src="https://img.shields.io/badge/FORTINET-NSE_5_%26_6-F59E0B?style=for-the-badge&logo=fortinet&logoColor=F59E0B&labelColor=050B14" alt="Fortinet NSE 5 & 6" /></a>
     <img src="https://komarev.com/ghpvc/?username=eng-omar-ahmad-akll&label=VIEWS&color=F59E0B&style=for-the-badge" alt="Profile Views" />
   </p>
 
@@ -89,6 +78,5 @@
 ## 📊 GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eng-omar-ahmad-akll&show_icons=true&bg_color=0B1628&title_color=F59E0B&icon_color=38BDF8&text_color=E2E8F0&border_color=1E3A5F&hide_border=false" alt="Omar Ahmed Akl GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-omar-ahmad-akll&layout=compact&bg_color=0B1628&title_color=F59E0B&icon_color=38BDF8&text_color=E2E8F0&border_color=1E3A5F&hide_border=false" alt="Top Languages" height="175" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eng-omar-ahmad-akll&bg_color=0B1628&color=E2E8F0&line=F59E0B&point=38BDF8&area=true&hide_border=true" alt="Omar Ahmed Akl GitHub Activity Graph" width="100%" />
 </div>
